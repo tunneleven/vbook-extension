@@ -39,6 +39,18 @@
       "type": "chinese_novel",
       "locale": "zh-CN",
       "language": "javascript"
+    },
+    {
+      "name": "Kanunu",
+      "author": "vBook",
+      "path": "https://raw.githubusercontent.com/tunneleven/vbook-extension/main/kanunu/plugin.zip",
+      "version": 1,
+      "source": "https://www.kanunu8.com",
+      "icon": "https://raw.githubusercontent.com/tunneleven/vbook-extension/main/kanunu/icon.png",
+      "description": "Đọc sách và tiểu thuyết tiếng Trung trên Kanunu (努努书坊)",
+      "type": "chinese_novel",
+      "locale": "zh-CN",
+      "language": "javascript"
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Kanunu",
+    "author": "vBook",
+    "version": 1,
+    "source": "https://www.kanunu8.com",
+    "description": "Đọc sách và tiểu thuyết tiếng Trung trên Kanunu (努努书坊)",
+    "locale": "zh-CN",
+    "language": "javascript",
+    "regexp": "^(?:https?://)?(?:www\\.)?kanunu8\\.com/(?:((?:book\\d*|101)/[a-zA-Z0-9_-]+)(?:/(?:index\\.html|\\d+\\.html)?)?|(?:files/[a-zA-Z0-9_-]+|wuxia|tuili)/\\d{6}/\\d+(?:\\.html|/\\d+\\.html))(?:[?#].*)?$",
+    "type": "chinese_novel",
+    "nsfw": false,
+    "encrypt": false
+  },
+  "script": {
+    "home": "home.js",
+    "explore": "explore.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
